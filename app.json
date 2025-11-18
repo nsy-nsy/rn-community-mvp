@@ -8,6 +8,7 @@
     "scheme": "communityapp",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
+    "entryPoint": "./App.tsx",
     "ios": {
       "supportsTablet": true
     },
